@@ -1,0 +1,165 @@
+{
+  "skills": {
+    "aws-ami-builder": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "d11d6f0cd2d44bad8986b37aed90c29e167f44bc71b8c32ef1a67d278abc621c",
+      "installMode": "copy",
+      "skillPath": "plugins/packer/skills/aws-ami-builder/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "azure-image-builder": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "37c4d97724a8059df44a75d114a9e304307ed3607f5922dacbe146de645893b3",
+      "installMode": "copy",
+      "skillPath": "plugins/packer/skills/azure-image-builder/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "azure-verified-modules": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "2e7f0ebe95fdc32efe7ad07a0cb6ca07633a0f02ed93fe1560e8e30413175b96",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/azure-verified-modules/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "new-terraform-provider": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "319ffc1342f758fd4d4c8ea4b82f0e01214ade6eed4a1619222e3322d475c5b5",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/new-terraform-provider/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "provider-actions": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "dcc8c97fd48947eaf940ea4bdc2b2fda387e3e2bf41196661462ffc9790bb2bf",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/provider-actions/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "provider-configuration": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "305d74e857cafd521f69855d3a7c025b4b87e6743ff7c812de7ab18ef42bba59",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/provider-configuration/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "provider-docs": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "a6808fedc3974f03f0d146537632e29214c0cc0441ba791048e85a25422722dc",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/provider-docs/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "provider-ephemeral-resources": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "dd1039799af3600a2da5cd675bd77870967bb03c19be8904e4754ea95b7e935b",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/provider-ephemeral-resources/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "provider-framework-migration": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "acdf99bf12d2445790e46afe2fccc9c0e376926855b8f89ae94762ba66acee57",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/provider-framework-migration/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "provider-resources": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "ad8eed78e61b5b1a0cc15117223aa496b76bf8d66221c0d197c8699df7731f6a",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/provider-resources/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "provider-test-patterns": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "375ae46d2da2540927b37ac6c892a9334184beda55b5f44011b74ff2be5dd193",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/provider-test-patterns/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "push-to-registry": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "a16db6cb2a5dddb003cca24d2acd6af2f7302fd3561779127d38c3246e2e494d",
+      "installMode": "copy",
+      "skillPath": "plugins/packer/skills/push-to-registry/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "refactor-module": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "64ebe229f5556a162308cbdf7c240d36de58dd2a0106734fa23f946a2c83864d",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/refactor-module/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "run-acceptance-tests": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "ebce49cf51359a21748ad19145e0bb84f2e5a08fb304e16f0cfcf07d0d5c53e6",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/run-acceptance-tests/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-policy": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "c243fc3645563f45a12b707cd6dc9ab08b477ae0a739a77f0e53b7379668507d",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/terraform-policy/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-search-import": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "7108fbb27c4cf308b4b01c1ca00d20d10c61a0efb9b2d0d4eeea24f0b3255a0e",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/terraform-search-import/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-stacks": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "380b33f57c2beaa7d8710619ed688e1c0f14cbc5da7fc98bf19d4d2d252476d1",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/terraform-stacks/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-style-guide": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "39a686ad7d71d99e5fbead0a5cbd666c096af8d38d152f7597eb314e5b2b622c",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/terraform-style-guide/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "terraform-test": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "8c66c1856320d5b74eb54b89f9c2553ff7e5733bfc08135edd922830287d0c0f",
+      "installMode": "copy",
+      "skillPath": "plugins/terraform/skills/terraform-test/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    },
+    "windows-builder": {
+      "commit": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+      "computedHash": "dece9b708d701164dd249631c135361724eba763bf9ce3feb57112d0274a7dfb",
+      "installMode": "copy",
+      "skillPath": "plugins/packer/skills/windows-builder/SKILL.md",
+      "source": "hashicorp/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

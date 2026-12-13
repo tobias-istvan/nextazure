@@ -1,0 +1,5 @@
+# cp terraform.tfvars.example terraform.tfvars  (git-ignored)
+# subscription_id    = "00000000-0000-0000-0000-000000000000"
+# location           = "westeurope"
+# server_actions_key = "output of: openssl rand -base64 32"
+# image_tag          = ""   # set after pushing the image
